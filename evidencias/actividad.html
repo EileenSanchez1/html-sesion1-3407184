@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        /* importacion de fuentes */
+        @font-face{
+            font-family: 'Inter';
+            src: url('inter/Inter.ttf') format('truetype');
+            font-weight: 700;
+            font-display: swap;
+    
+        }
+
+        @font-face{
+            font-family: 'Inter';
+            src: url('inter/Inter.ttf') format('truetype');
+            font-weight: 400;
+            font-style: bold;
+            font-display: swap;
+            
+        }
+
+        /* reseteo estilos */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+    /* body */
+    body{
+        background-color: lightgray;
+        font-family: 'Inter', sans-serif;
+    }
+    /* BEM:: Bloque(contenedor
+    elemento
+    modificador) 
+    */
+
+    .card{
+        width: 300px;
+        height: auto;
+        background-color: white;
+        margin:20px auto;
+        box-shadow: 5px 5px 15px 5px #4e4d4d;
+        border-radius: 15px;
+    }
+
+    .card__company{
+        width: auto;
+        height: 90px;
+        background-color: #3e3e40;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        text-align: center;
+        padding-top: 70px;
+        font-weight: bold;
+        color: white;
+        font-size: 20px;
+
+    }
+
+    .card__flag {
+        background-color: #76C4C4;
+        height: 60px;
+    }
+    
+    .card__img{
+        width: 150px;
+        height: 150px;   
+        display: block;
+        object-fit: cover;
+        margin: auto auto;
+        margin-top: -100px;
+        border-radius:50%;
+        border: black solid 2px;
+    }
+
+    .card__name{
+        text-align: center;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+    .card__name--negrita{
+        font-weight: bold;
+    } 
+
+    .card__profession{
+        text-align: center;
+        margin-top: auto;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 13px;
+        letter-spacing: 1px;
+        color: #76C4C4;
+    }
+
+    .card__table{
+        font-size: 12px;
+        width: 140%;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto; 
+    }
+
+    .card__table--atributo{
+        font-weight: bold;
+        color:#76C4C4;
+    }
+
+    </style>
+</head>
+<body>
+    <!--contenedor-->
+    <div class="card">
+        <!--empresa -->
+        <div class="card__company">SENA CGMLTI</div>
+        <div class="card__flag"></div>
+        <img class="card__img" src="foto_de_perfil.jpg" alt="img">
+        <div class="card__name">Eileen <span class="card__name--negrita">Sanchez</span></div>
+        <div class="card__profession">Web Design & Development</div>
+        <table class="card__table">
+            <tr> 
+                <td class="card__table--atributo">ID</td>
+                <td>102345</td>
+            </tr>
+            <tr>
+                <td class="card__table--atributo">Documento</td>
+                <td>12345678</td>
+            </tr>
+            <tr>
+                <td class="card__table--atributo">Correo</td>
+                <td>ajkaj@gmail.com</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
